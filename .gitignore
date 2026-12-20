@@ -1,0 +1,7 @@
+.godot/
+.kerja/
+*.apk
+*.jks
+*.keystore
+*.p12
+.env
