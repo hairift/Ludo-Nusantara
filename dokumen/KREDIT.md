@@ -1,5 +1,7 @@
 # Kredit dan lisensi
 
+Ludo Nusantara adalah properti **Muhammad Arif Triyana**. [Lisensi proyek](../LICENSE.md) mengatur penggunaan dan penjualan materi milik pemilik proyek. Komponen pihak ketiga di bawah ini tetap mengikuti lisensi masing-masing.
+
 ## Musik
 
 [Carefree](https://www.incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037) karya Kevin MacLeod dari incompetech.com, ISRC USUAN1400037. Lisensi [Creative Commons Atribusi 4.0 Internasional](https://creativecommons.org/licenses/by/4.0/). Berkas MP3 asli disimpan dengan nama santai.mp3. Permainan menurunkan volume dan mengulang pemutaran.

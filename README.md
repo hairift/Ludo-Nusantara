@@ -13,6 +13,8 @@ Mainkan Ludo bersama teman di satu perangkat atau tantang komputer tanpa koneksi
 
 <p align="center"><a href="https://github.com/hairift/Ludo-Nusantara/releases/latest/download/Ludo-Nusantara-1.0.0.apk"><strong>Unduh APK Android v1.0.0</strong></a> · <a href="https://github.com/hairift/Ludo-Nusantara/releases">Catatan rilis</a> · <a href="dokumen/PENGEMBANGAN.md">Panduan pengembangan</a></p>
 
+**© 2026 Muhammad Arif Triyana.** Ludo Nusantara boleh dimainkan gratis untuk penggunaan pribadi. Penjualan dan penjualan kembali memerlukan pembelian lisensi komersial serta izin tertulis dari pemilik terlebih dahulu. [Baca lisensi](LICENSE.md) · [Hubungi pemilik](https://github.com/hairift/Ludo-Nusantara/issues/new?title=Permohonan%20lisensi%20komersial)
+
 ## Memulai permainan
 
 1. Pilih **Mulai Bermain** lalu **Lawan Komputer** atau **Satu Perangkat**.
